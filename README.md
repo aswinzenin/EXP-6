@@ -46,6 +46,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
+<img width="392" height="655" alt="727937771-e62c85ca-8d80-48b6-94d2-fadbef96cd1c" src="https://github.com/user-attachments/assets/0aef4de1-8405-403b-b681-43acbfe0e782" />
 
 *[ Insert the LVDT construction / circuit diagram here ]*
 
@@ -56,23 +57,36 @@ In practice, a small residual voltage is observed at the null position due to ca
 Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
 
 ### A. Positive displacement of core
+<img width="1446" height="788" alt="727939398-6f2b1c6d-5813-450e-a309-1f93227ea9cc" src="https://github.com/user-attachments/assets/f885f198-0fdb-45b1-be56-b26530b0a141" />
 
 *[ Paste the Virtual Lab screenshot – positive displacement ]*
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
-### B. Negative displacement of core
+### B. Negati<img width="1342" height="787" alt="727940923-cfdf7397-00d5-4707-b0d1-fa3c2547655a" src="https://github.com/user-attachments/assets/baf66227-e24b-4a38-adc9-00de1b33f6f2" />
+ve displacement of core
 
 *[ Paste the Virtual Lab screenshot – negative displacement ]*
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
+S. No.	Displacement x (mm)	Output voltage Vo (V)
 
 **Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
 
 ### A. Positive displacement of core
-
+S. No.	Displacement x (mm)	Output voltage Vo (V)
+1	1	0.20
+2	2	0.40
+3	3	0.60
+4	4	0.80
+5	5	1.00
+6	6	1.20
+7	7	1.40
+8	8	1.60
+9	9	1.80
+10	10	2.00
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
 | 1 | | |
@@ -87,7 +101,17 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 | 10 | | |
 
 ### B. Negative displacement of core
-
+S. No.	Displacement x (mm)	Output voltage Vo (V)
+1	-1	-0.20
+2	-2	-0.40
+3	-3	-0.60
+4	-4	-0.80
+5	-5	-1.00
+6	-6	-1.20
+7	-7	-1.40
+8	-8	-1.60
+9	-9	-1.80
+10	-10	-2.00
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
 | 1 | | |
@@ -108,6 +132,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
 ## MODEL GRAPH
+<img width="905" height="360" alt="727963300-5af9cc3f-3af7-45f9-84a2-788ab7880d59" src="https://github.com/user-attachments/assets/3d4cfe9c-8c87-497d-acb3-8f8c0c6556da" />
 
 ### Displacement vs output voltage (positive and negative directions)
 
